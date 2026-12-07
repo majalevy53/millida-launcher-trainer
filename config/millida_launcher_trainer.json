@@ -1,0 +1,7 @@
+{
+  "package": "millida-launcher-trainer",
+  "target": "Millida Launcher",
+  "version": "v1.7.7",
+  "arch": "x86_64",
+  "salt": "c8b479"
+}
