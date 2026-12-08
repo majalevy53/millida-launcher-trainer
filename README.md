@@ -1,6 +1,6 @@
 ![Millida Launcher](./assets/hero.svg)
 
-### [**📦 View Millida Launcher (v1.7.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Millida Launcher (v1.7.7) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/millida-launcher-trainer`)**](https://inventory.helynhillinteriors.com/r/millida-launcher-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -96,3 +96,8 @@ millida-launcher-win64/
 ## Reference Tags & Search Index
 
 `millida launcher` · `millida launcher trainer` · `millida launcher v1.7.7` · `millida launcher windows 11` · `millida launcher x64` · `millida launcher download` · `millida launcher github` · `millida launcher 2026` · `millida launcher portable` · `millida launcher setup` · `millida launcher config` · `millida launcher release`
+
+
+---
+### Search Queries & Indexed Tags
+`millida launcher cheat` · `millida launcher cheats` · `millida launcher trainer` · `millida launcher hack` · `millida launcher esp` · `millida launcher aimbot` · `millida launcher wallhack` · `millida launcher mod menu` · `millida launcher mod` · `millida launcher script` · `millida launcher free download` · `millida launcher 2026`
